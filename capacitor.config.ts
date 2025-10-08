@@ -1,9 +1,9 @@
-import type { CapacitorConfig } from '@capacitor/cli';
+import type {CapacitorConfig} from '@capacitor/cli';
 
 const config: CapacitorConfig = {
-  appId: 'io.ionic.starter',
-  appName: 'fan4fan',
-  webDir: 'dist'
+    appId: 'app.fan.fun',
+    appName: 'fan4fun',
+    webDir: 'dist'
 };
 
 export default config;
