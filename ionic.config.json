@@ -1,0 +1,7 @@
+{
+  "name": "fan4fan",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
